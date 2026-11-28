@@ -1,6 +1,6 @@
 hours=int(input("How many hours can you study today? :"))
 if hours>8:
-   print("\nWARNING! Studying for too many hours may cause burnout")
+   print("\nWARNING! Studying for too many hours may cause burnout\n")
    print("Remember to take breaks properly\n")
 subject1=input("Which subject is your weakest right now? :")
 subject2=input("Which subject is less weaker than your weakest:")
