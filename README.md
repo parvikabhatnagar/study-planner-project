@@ -5,5 +5,9 @@
 * It also assesses the student's mood and suggests way to optimise it or use it well.
 * This project was made by accounting for demanding syllabus and a packed schedule, usually for students preparing for competitive exams such as JEE and NEET.
 ## How to Run
-* 1. Download the repository files
-  2. 
+1. Make sure you have **Python 3** installed on your computer.
+2. Clone or download this repository.
+3. Open your terminal inside the project folder and run:
+   ```bash
+   python3 study_planner.py
+   ```
